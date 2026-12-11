@@ -4,8 +4,8 @@ import { Peakst8 } from "@peakst8/sdk";
 export default function PumaPage() {
   useEffect(() => {
     const instance = new Peakst8({
-      baseUrl: import.meta.env.VITE_BASE_URL,
-      eventId:  import.meta.env.VITE_EVENT_ID_PUMA,
+      baseUrl: "https://run.peakst8.club",
+      eventId: "cmx4s5kjc000007mo3heem3nu",
     });
 
     // The SDK adds the fixed Register bar (and spacer) at the bottom.
@@ -22,7 +22,7 @@ export default function PumaPage() {
         </a>
         <h1 className="mt-6 text-4xl font-bold leading-tight sm:text-5xl">Puma Project 3</h1>
         <p className="mt-4 max-w-xl text-lg text-slate-400">
-          Second test page: the same SDK, mounted with event id <code>puma-project3</code>.
+          Second test page: the same SDK, mounted with event id <code>cmx4s5kjc000007mo3heem3nu</code>.
         </p>
       </div>
     </div>
